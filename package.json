@@ -85,7 +85,7 @@
     "react": "19.0.0",
     "react-native": "0.79.2",
     "react-native-builder-bob": "^0.40.12",
-    "turbo": "^1.10.7",
+    "turbo": "^2.9.14",
     "typescript": "^5.8.3"
   },
   "peerDependencies": {
